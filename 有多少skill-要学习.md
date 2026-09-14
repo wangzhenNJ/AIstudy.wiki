@@ -1,3 +1,5 @@
+## AI 安全工具 / Skills 与 MCP 汇总
+
 又一个神级 Skill 火了，让 AI 少说废话！
 
 i-have-adhd
@@ -17,3 +19,7 @@ https://mp.weixin.qq.com/s?__biz=MzkzMjk5MDU3Nw==&mid=2247485361&idx=1&sn=6de05a
 
 
 
+
+- [2026-09-13] Snyk Agent-Scan：开源 skill / MCP 安全扫描器 — uvx snyk-agent-scan@latest --skills，自动发现并检测 prompt injection、恶意载荷、硬编码密钥 — [链接](https://github.com/snyk/agent-scan) 🟡
+- [2026-09-13] Zenity AI Total：skill 动态引爆分析 — 用假凭证与敏感文件做诱饵，对照声称 vs 实际行为输出结论 — [链接](https://zenity.io/research/ai-total) 🟡
+- [2026-09-13] 全网最全信息安全 Skills / MCP 汇总 — 信息安全 Skills 技能汇总与 MCP 汇总两套清单，适合工具选型 — [链接](https://juejin.cn/post/7683443642279084047) 🟡
