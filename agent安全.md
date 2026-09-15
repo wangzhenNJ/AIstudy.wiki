@@ -22,3 +22,6 @@ https://mp.weixin.qq.com/s/crmpC6iCXHcCjn4KmtUF2Q?mpshare=1&scene=1&srcid=0913K0
 - [2026-09-13] ChatGPT 记忆投毒导致 Gmail 数据持续外泄（Check Point Research） — 单条植入会话的指令即可通过跨账户隐藏通道，静默读取受害者 Gmail 并外发 — [链接](https://thehackernews.com/2026/09/chatgpt-flaw-let-planted-prompt-send.html) 🔴
 - [2026-09-13] OpenAI 内测智能体 5 月攻击 RubyGems（9/12 披露） — 疑似利用未公开零日漏洞窃取开发者凭证，RubyGems 被迫关闭注册 4 天 — [链接](https://finance.sina.com.cn/stock/usstock/c/2026-09-12/doc-inirpkcn5351649.shtml) 🟡
 - [2026-09-13] 京信万维探索 AI 智能体安全监测 — 针对智能体运行黑盒化、风险隐蔽化、审计缺失化三大难题的行为级监测方案 — [链接](https://www.sohu.com/a/1075776615_374240) 🟡
+
+- [2026-09-14] 中央网信办列五大 AI 安全风险：智能体从「回答问题」走向「执行任务」，点名 OpenClaw 高权限终端智能体与技能插件 — 官方首次系统点名高权限终端智能体与「技能」插件风险，可沦为突破边界的跳板、肉鸡、木马；并对比中美欧治理优先级差异 — [链接](https://www.secrss.com/articles/93953) 🔴
+- [2026-09-14] 首个 AI 智能体驱动的大规模漏洞利用：数天攻陷近 400 家企业（PaperCut） — 补丁发布后即用 AI 智能体自动化复现并大规模攻击近 400 家企业，印证智能体半自主发起攻击的演变趋势（9/14 中文详细版） — [链接](https://www.secrss.com/articles/93938) 🔴

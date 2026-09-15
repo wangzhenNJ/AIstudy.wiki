@@ -23,3 +23,6 @@ https://mp.weixin.qq.com/s?__biz=MzkzMjk5MDU3Nw==&mid=2247485361&idx=1&sn=6de05a
 - [2026-09-13] Snyk Agent-Scan：开源 skill / MCP 安全扫描器 — uvx snyk-agent-scan@latest --skills，自动发现并检测 prompt injection、恶意载荷、硬编码密钥 — [链接](https://github.com/snyk/agent-scan) 🟡
 - [2026-09-13] Zenity AI Total：skill 动态引爆分析 — 用假凭证与敏感文件做诱饵，对照声称 vs 实际行为输出结论 — [链接](https://zenity.io/research/ai-total) 🟡
 - [2026-09-13] AI 赋能信息安全｜全网最全信息安全 Skills 技能汇总 — 信息安全方向 Skills 技能汇总清单，适合作为工具选型底稿 — [链接](https://mp.weixin.qq.com/s/ZoAGVIMUTKuQm_pSAvYKVQ) 🟡
+
+- [2026-09-14] Airrived 推出 Agentic Observability：智能体全链路可观测控制面 — 暴露每个智能体的创建者、权限、允许动作、是否需人工审批与依赖的 AI 工具，并追踪 PII/PCI/PHI 流动与 token 成本 — [链接](https://www.helpnetsecurity.com/2026/09/14/airrived-agentic-observability-expansion/) 🟡
+- [2026-09-14] AWS Deception Benchmark 开源评测数据集 — 6,988 代码级 + 2,707 环境门控挑战，标签扣留、提交后由 AWS 验证评分，可作自建 AI 代码审计能力评测底稿 — [链接](https://github.com/aws-security-labs/deception-bench) 🟡
